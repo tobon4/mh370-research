@@ -8,10 +8,15 @@ on:
       - edited
       - synchronize
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   validate:
     name: Validate PR title
     runs-on: ubuntu-slim
+    timeout-minutes: 10
     permissions:
       pull-requests: read
     steps:
