@@ -1,0 +1,30 @@
+version: 2
+
+updates:
+- package-ecosystem: "github-actions"
+  directory: "/"
+
+  schedule:
+    interval: "daily"
+    time: "06:00"
+    timezone: "Europe/Stockholm"
+
+  cooldown:
+    default-days: 7
+
+  rebase-strategy: "auto"
+
+  commit-message:
+    prefix: "chore"
+    include: "scope"
+
+  groups:
+    internal-actions:
+      patterns:
+      - "tobon4/*"
+
+    external-actions:
+      patterns:
+      - "*"
+      exclude-patterns:
+      - "tobon4/*"
