@@ -1,0 +1,38 @@
+name: Lint documentation
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lint-documentation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  cspell:
+    name: Spell check
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check spelling
+        uses: streetsidesoftware/cspell-action@8b9cb07fd664a567beafb195df6be8dd0e0aa510 # v10.0.0
+        with:
+          files: '**/*.md'
+          config: 'cspell.json'
+          trust_config: false
+          incremental_files_only: false
+          strict: true
+          suggestions: true
+          inline: error
+          summary: true

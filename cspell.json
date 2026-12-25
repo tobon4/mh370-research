@@ -1,0 +1,30 @@
+{
+  "version": "0.2",
+  "language": "en-GB",
+  "words": [
+    "ADX",
+    "AUV",
+    "ATSB",
+    "Blelly",
+    "Bodin",
+    "BFO",
+    "BTO",
+    "CSIRO",
+    "DSTG",
+    "Geelvinck",
+    "Iannello",
+    "Inmarsat",
+    "MEDA",
+    "SATCOM",
+    "Ulich",
+    "WSPR",
+    "zizmor",
+    "arbitre",
+    "yamllint"
+  ],
+  "ignorePaths": [
+    "node_modules/**",
+    "dist/**",
+    "CHANGELOG.md"
+  ]
+}
