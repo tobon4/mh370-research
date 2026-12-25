@@ -35,4 +35,4 @@ jobs:
             chore
             build
             revert
-          requireScope: true
+          requireScope: false
