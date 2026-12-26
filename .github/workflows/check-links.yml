@@ -46,6 +46,13 @@ jobs:
               done
             done
           done
+          for protocol in --http1.1 --http2; do
+            printf '\nATSB overview | protocol request: %s | browser user agent | method: GET\n' "$protocol"
+            curl --silent --show-error --location --max-time 10 "$protocol" \
+              --user-agent 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36' \
+              --output /dev/null --write-out 'status=%{http_code} negotiated_http=%{http_version}\n' \
+              'https://www.atsb.gov.au/mh370-search-overview' || true
+          done
       - uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           failIfEmpty: false
