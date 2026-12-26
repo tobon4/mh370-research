@@ -1,3 +1,11 @@
 # Lychee's accepted status codes are considered valid.
-# Add codes such as 403 or 429 if a site blocks automated link checks.
 accept = ["200..=299"]
+
+exclude = [
+    # LinkedIn blocks automated link validation.
+    '^https://www\.linkedin\.com/',
+
+    # ATSB requests fail from GitHub Actions runners.
+    # References require manual verification.
+    '^https://www\.atsb\.gov\.au/',
+]
