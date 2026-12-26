@@ -1,58 +1,58 @@
-# MEDA - MH370 Evidence Dependency Analysis
+# MEDA: MH370 Evidence Dependency Analysis
 
-This is a completely independent project around the vanishing of Malaysia Airlines flight 370 (MH370, or MAS370, as per the ICAO code).
+MEDA is an independent research project examining the evidence and assumptions behind conclusions about the disappearance of Malaysia Airlines Flight 370 (MH370, also identified by the ICAO flight designator MAS370).
 
-As of this writing it is unknown how actively this project will be worked on. It is based on a personal interest in the incident - time and energy will be driving factors.
+The project's scope will develop as research progresses and contributions grow.
 
 ## Motivation
 
-Throughout the years numerous scientists from different fields have contributed to help trying to find the remains of the aircraft. As data, technology and AI evolve every more rapidly, any piece, however small it may be, can hold clues to solving the mystery.
+Over the years, researchers from many disciplines have worked to locate the aircraft. Improvements in data access, technology and AI may help researchers revisit earlier analyses and explore new approaches.
 
-Like with donations, the more people that contribute the better it is, and today we have tools not available in 2014, 2015. So the motivation behind this project can be summarized as follows:
-- A substantial mystery not yet solved, after 12 years
-- The community keeps on finding new ideas, revisiting data, showing dedication
-  - Is there any way to contribute or help out?
-- Bringing closure to the families, and hopefully get more information on how and why the aeroplane went missing.
+The project is motivated by:
+
+- An unresolved mystery more than a decade after MH370 disappeared.
+- A dedicated research community that continues to revisit data and develop new ideas.
+- An opportunity to help families and the public understand the evidence and the remaining uncertainties.
 
 ### Elements of the Mystery
 
-Further driving factors that fuel the desire to locate the aeroplane, or the remains of it, are:
+Questions that continue to drive interest in locating the aircraft include:
 
 - **Why?**
-  - While some theories suggest a catastrophe, data and evidence clearly point towards deliberate maneuvers. The question then becomes:
-    - Who, and why?
-  - Why have not the aeroplane remains been found yet? Despite
+  - Some analyses interpret the available data as evidence of deliberate manoeuvres. This interpretation and its assumptions warrant careful review.
+  - If deliberate manoeuvres occurred, who was responsible, and why?
+  - Why have the aircraft's remains not been found despite:
     - Years of sophisticated research
-    - Millions of km² of ocean surface being searched
-    - 200,000+ km² of distinct seafloor being searched
-    - Wrong search areas or acoustic shadow zones?
+    - Millions of square kilometres of ocean surveyed
+    - More than 200,000 square kilometres of distinct seafloor surveyed
+    - Questions about search-area estimates and possible acoustic shadow zones
 
-The fact that so many areas have been covered, along with ever more refined analyses, only deepens the mystery. What is some, or a combination, of assumptions are wrong?
+The extensive search coverage and increasingly refined analyses deepen the mystery, while raising another question: could one or more underlying assumptions be wrong?
 
 ## What is MEDA?
 
-As mentioned, there are many highly skilled scientists that have dedicated time and effort to:
+Researchers have contributed to MH370 research by:
 
-- Analyze the Inmarsat satellite data
-- Work out debris drift analyses
-- Bringing forth flight paths
-- Suggesting search areas and hotspots
+- Analysing satellite data, including Inmarsat data
+- Modelling debris drift
+- Reconstructing possible flight paths
+- Identifying potential search areas
 
-The list can go on and become long.
+These and other findings can appear independent while relying on the same measurements, assumptions, models or earlier publications.
 
-This project revolves more around investigations of the scientific foundations upon which existing conclusions are built. Researchers have approached the mystery from different scientific and technical perspectives, sometimes reaching similar conclusions and sometimes reaching substantially different ones. However, seemingly independent research findings may rely on the same underlying measurements, assumptions, mathematical models or previously published findings.
+MEDA investigates the scientific foundations on which existing conclusions are built. Researchers have approached the mystery from different scientific and technical perspectives, sometimes reaching similar conclusions and sometimes reaching substantially different ones.
 
-**Agreement between researchers does not necessarily constitute independent corroboration:**
+**Agreement among researchers does not, by itself, establish independent corroboration.**
 
 ![MEDA explained overview](assets/images/meda-explained-overview.PNG)
 
-If an underlying assumption turns out to be incorrect, all three conclusions could be affected simultaneously.
+If an assumption shared by several analyses is incorrect, their conclusions could be affected at the same time.
 
-That is the central problem MEDA seeks to investigate.
+MEDA investigates how these dependencies affect confidence in research findings.
 
 ### Primary Research Objectives
 
-Below table summarizes some of our goals:
+The table below summarises some of the project's goals:
 
 | Research area | Question MEDA seeks to answer |
 |---|---|
@@ -67,9 +67,10 @@ Below table summarizes some of our goals:
 | Uncertainty | How much confidence can reasonably be attributed to a particular finding? |
 | Search-area analysis | How have these findings influenced historical and proposed search areas? |
 
-### Primary Research Scopes
+### Research Areas
 
-The project intends to examine several interconnected research domains, including:
+The project aims to examine several interconnected research domains, including:
+
 - Satellite communications and Inmarsat data.
 - Radar observations and aircraft tracking data.
 - Aircraft performance and flight-path modelling.
@@ -80,21 +81,22 @@ The project intends to examine several interconnected research domains, includin
 
 ### Primary Research Philosophy
 
-MEDA does not begin with a predetermined flight path, crash location or explanation for the disappearance of MH370. Instead, the project seeks to establish what the available evidence supports, what it contradicts and what remains uncertain.
+MEDA does not begin with a predetermined flight path, crash location or explanation for MH370's disappearance. Instead, it asks what the available evidence supports, what it contradicts and what remains uncertain.
 
-Particular emphasis is placed on transparency, reproducibility, evidence provenance and the explicit documentation of scientific assumptions.
+Transparency, reproducibility, evidence provenance and explicit documentation of scientific assumptions are central to this work.
 
-The absence of a confirmed aircraft location, despite extensive search efforts, provides further motivation to investigate not only the available evidence but also the relationships, limitations and uncertainties underlying existing conclusions.
+The aircraft has not been located despite extensive search efforts. This motivates examining the available evidence as well as the relationships, limitations and uncertainties underlying existing conclusions.
 
-Through open-source software, structured data and reproducible analytical methods, MEDA aims to contribute to a more transparent and systematic understanding of the scientific evidence surrounding MH370.
+Through open-source software, structured data and reproducible methods, MEDA aims to contribute to a more transparent and systematic analysis of the scientific evidence surrounding MH370.
 
-All findings should remain open to scrutiny, independent verification, revision and rejection when justified by the evidence.
+Findings should remain open to scrutiny, independent verification, revision or rejection when the evidence warrants it.
 
 ## About the Author
 
-I have an MSc in Software Engineering (2004) and currently work as a DevOps engineer.
-I am generally drawn to the "known unknowns" - mysteries, such as:
-- The Universe and quantum mechanics
+I hold an MSc in Software Engineering (2004) and work as a DevOps engineer.
+I am drawn to the "known unknowns": mysteries such as:
+
+- The universe and quantum mechanics
 - The Dyatlov Pass incident
 - MH370
 
@@ -102,12 +104,12 @@ The disappearance of MH370 is particularly fascinating to me because of its comp
 
 I am not an aviation accident investigator, nor do I claim specialist expertise in all the scientific disciplines involved. This project is an independent research initiative driven by curiosity, critical thinking and a willingness to learn.
 
-The objective is not to defend a predetermined theory, but to investigate what the available evidence supports, what it contradicts and what remains unknown.
+The aim is to investigate what the available evidence supports, what it contradicts and what remains unknown.
 
 ### Contact
-- E-mail: tobias.bondesson@gmail.com
-- LinkedIn: https://www.linkedin.com/in/tobias-bondesson-09bb6862/
+- Email: <tobias.bondesson@gmail.com>
+- LinkedIn: <https://www.linkedin.com/in/tobias-bondesson-09bb6862/>
 
 ## Contribute
 
-Any contribution is welcome. As of now the work consists mostly of building up the repository structure and starting the first research objective. More information to come.
+Contributions are welcome. The work currently focuses on establishing the repository structure and beginning the first research objective. More information will follow.
