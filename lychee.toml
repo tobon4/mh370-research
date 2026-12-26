@@ -3,3 +3,7 @@ accept = ["200..=299"]
 
 # LinkedIn blocks automated link checks with HTTP 999. Exclude only LinkedIn URLs.
 exclude = ['^https://www\.linkedin\.com/']
+
+# Retry transient network and HTTP/2 errors before reporting a link as broken.
+max_retries = 5
+retry_wait_time = 2
