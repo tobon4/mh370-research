@@ -1,3 +1,5 @@
 # Lychee's accepted status codes are considered valid.
-# 999 is returned by LinkedIn to automated link checks.
-accept = ["200..=299", "999"]
+accept = ["200..=299"]
+
+# LinkedIn blocks automated link checks with HTTP 999. Exclude only LinkedIn URLs.
+exclude = ['^https://www\.linkedin\.com/']
