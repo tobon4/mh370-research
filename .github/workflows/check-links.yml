@@ -25,34 +25,6 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Compare ATSB HTTP versions and methods
-        shell: bash
-        run: |
-          urls=(
-            'https://www.atsb.gov.au/mh370-search-overview'
-            'https://www.atsb.gov.au/sites/default/files/investigation-reports/operational-search-for-mh370_final_3oct2017.pdf'
-          )
-          for url in "${urls[@]}"; do
-            for protocol in --http1.1 --http2; do
-              for method in HEAD GET; do
-                printf '\nURL: %s | protocol request: %s | method: %s\n' "$url" "$protocol" "$method"
-                if [[ "$method" == HEAD ]]; then
-                  method_args=(--head)
-                else
-                  method_args=(-X GET)
-                fi
-                curl --silent --show-error --location --max-time 30 "$protocol" "${method_args[@]}" \
-                  --output /dev/null --write-out 'status=%{http_code} negotiated_http=%{http_version}\n' "$url" || true
-              done
-            done
-          done
-          for protocol in --http1.1 --http2; do
-            printf '\nATSB overview | protocol request: %s | browser user agent | method: GET\n' "$protocol"
-            curl --silent --show-error --location --max-time 10 "$protocol" \
-              --user-agent 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36' \
-              --output /dev/null --write-out 'status=%{http_code} negotiated_http=%{http_version}\n' \
-              'https://www.atsb.gov.au/mh370-search-overview' || true
-          done
       - uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           failIfEmpty: false
