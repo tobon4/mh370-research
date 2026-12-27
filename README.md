@@ -1,6 +1,8 @@
 # MEDA: MH370 Evidence Dependency Analysis
 
-MEDA is an open research project examining the evidence and assumptions behind conclusions about the disappearance of Malaysia Airlines Flight 370 (MH370, also identified by the ICAO flight designator MAS370). The project aims to make evidence provenance, dependencies and assumptions visible and reviewable.
+MEDA is an open research project examining the evidence and assumptions behind conclusions about the disappearance of Malaysia Airlines Flight 370 (MH370, also identified by the ICAO flight designator MAS370).
+
+The project aims to make evidence provenance, dependencies and assumptions visible and reviewable.
 
 Above all, the disappearance of MH370 is a human tragedy involving 239 passengers and crew. MEDA recognises the profound loss experienced by their families and the importance of treating the subject with respect and sensitivity [\[1\]](#ref-malaysia-report).
 
@@ -30,8 +32,6 @@ The aircraft has not been located despite extensive search operations in the Ind
 
 The Australian Transport Safety Bureau (ATSB) reports these activities separately: the 52-day surface search covered several million square kilometres; bathymetric surveys mapped 710,000 square kilometres of seafloor; and high-resolution sonar searches covered more than 120,000 square kilometres. A later ATSB overview reports that the total seafloor searched was close to 200,000 square kilometres after a subsequent operation. These figures describe different activities and stages of the search; they should not be combined or described as a distinct, non-overlapping area without checking the underlying search footprints [\[2\]](#ref-atsb-search-report)[\[3\]](#ref-atsb-search-overview).
 
-The continuing challenge is to determine whether the search areas and methods were guided by sound assumptions, and how uncertainty in those assumptions affects the probability of locating the aircraft.
-
 ## What is MEDA?
 
 Researchers have contributed to MH370 research by:
@@ -43,9 +43,9 @@ Researchers have contributed to MH370 research by:
 
 These and other findings can appear independent while relying on the same measurements, assumptions, models or earlier publications.
 
-MEDA investigates the scientific foundations on which existing conclusions are built. Researchers have approached the mystery from different scientific and technical perspectives, sometimes reaching similar conclusions and sometimes reaching substantially different ones.
+**MEDA investigates the scientific foundations on which existing conclusions are built**. Researchers have approached the mystery from different scientific and technical perspectives, sometimes reaching similar conclusions and sometimes reaching substantially different ones.
 
-**Agreement among researchers does not, by itself, establish independent corroboration.**
+**Agreement among researchers does not - by itself - establish independent corroboration.**
 
 ![MEDA explained overview](assets/images/meda-explained-overview.png)
 
@@ -90,10 +90,6 @@ MEDA distinguishes observations—the measurements and records—from interpreta
 
 Transparency, reproducibility, evidence provenance and explicit documentation of scientific assumptions are central to this work.
 
-The aircraft has not been located despite extensive search efforts. This motivates examining the available evidence as well as the relationships, limitations and uncertainties underlying existing conclusions.
-
-Through open-source software, structured data and reproducible methods, MEDA aims to contribute to a more transparent and systematic analysis of the scientific evidence surrounding MH370.
-
 Findings should remain open to scrutiny, independent verification, revision or rejection when the evidence warrants it.
 
 ## About the Author
@@ -107,11 +103,7 @@ I am drawn to the "known unknowns": mysteries such as:
 
 The disappearance of MH370 is particularly fascinating to me because of its complexity, the diversity of available evidence and the uncertainty that remains despite extensive international search efforts.
 
-I am not an aviation accident investigator, nor do I claim specialist expertise in all the scientific disciplines involved. This project is an independent research initiative driven by curiosity, critical thinking and a willingness to learn.
-
-My professional background in software engineering influences MEDA's emphasis on structured data, traceability, reproducibility, systematic validation and transparent documentation.
-
-The aim is to investigate what the available evidence supports, what it contradicts and what remains unknown.
+I am not an aviation accident investigator, nor do I claim specialist expertise in all the scientific disciplines involved. _This project is an independent research initiative driven by curiosity, critical thinking and a willingness to learn_.
 
 ### Contact
 - Email: <tobias.bondesson@gmail.com>
