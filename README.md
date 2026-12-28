@@ -30,7 +30,7 @@ The cause of MH370's loss remains undetermined [\[1\]](#ref-malaysia-report). So
 
 The aircraft has not been located despite extensive search operations in the Indian Ocean. Search efforts have included surface searches by aircraft and vessels, bathymetric mapping of the seabed, and high-resolution underwater sonar searches for the aircraft and its debris [\[2\]](#ref-atsb-search-report).
 
-The Australian Transport Safety Bureau (ATSB) reports these activities separately: the 52-day surface search covered several million square kilometres; bathymetric surveys mapped 710,000 square kilometres of seafloor; and high-resolution sonar searches covered more than 120,000 square kilometres. A later ATSB overview reports that the total seafloor searched was close to 200,000 square kilometres after a subsequent operation. These figures describe different activities and stages of the search; they should not be combined or described as a distinct, non-overlapping area without checking the underlying search footprints [\[2\]](#ref-atsb-search-report)[\[3\]](#ref-atsb-search-overview).
+The Australian Transport Safety Bureau (ATSB) reports these activities separately: the 52-day surface search covered several million square kilometres; bathymetric surveys mapped 710,000 square kilometres of seafloor; and high-resolution sonar searches covered more than 120,000 square kilometres. A later ATSB overview reports that the total seafloor searched was close to 200,000 square kilometres after a subsequent operation. These figures describe different activities and stages of the search; they should not be combined or described as a distinct, non-overlapping area without checking the underlying search footprints [\[2\]](#ref-atsb-search-report), [\[3\]](#ref-atsb-search-overview).
 
 ## What is MEDA?
 
@@ -115,8 +115,6 @@ Contributions are welcome. The work currently focuses on establishing the reposi
 
 ## References
 
-<ol>
-  <li id="ref-malaysia-report">Ministry of Transport Malaysia, <a href="https://www.mot.gov.my/en/MH370%20Investigation%20Report/01-Report/MH370SafetyInvestigationReport.pdf"><em>MH370 Safety Investigation Report</em></a>, 2018. The report records 227 passengers and 12 crew on board and states that definitive conclusions could not be drawn while the main wreckage and recorders remained undiscovered.</li>
-  <li id="ref-atsb-search-report">Australian Transport Safety Bureau, <a href="https://www.atsb.gov.au/sites/default/files/investigation-reports/operational-search-for-mh370_final_3oct2017.pdf"><em>The Operational Search for MH370</em></a>, final report, 2017.</li>
-  <li id="ref-atsb-search-overview">Australian Transport Safety Bureau, <a href="https://www.atsb.gov.au/mh370-search-overview">MH370 search overview</a>, including the reported total seabed search area after the 2018 operation.</li>
-</ol>
+1. <a name="ref-malaysia-report"></a> Ministry of Transport Malaysia, [*MH370 Safety Investigation Report*](https://www.mot.gov.my/en/MH370%20Investigation%20Report/01-Report/MH370SafetyInvestigationReport.pdf), 2018. The report records 227 passengers and 12 crew on board and states that definitive conclusions could not be drawn while the main wreckage and recorders remained undiscovered.
+2. <a name="ref-atsb-search-report"></a> Australian Transport Safety Bureau, [*The Operational Search for MH370*](https://www.atsb.gov.au/sites/default/files/investigation-reports/operational-search-for-mh370_final_3oct2017.pdf), final report, 2017.
+3. <a name="ref-atsb-search-overview"></a> Australian Transport Safety Bureau, [MH370 search overview](https://www.atsb.gov.au/mh370-search-overview), including the reported total seabed search area after the 2018 operation.
