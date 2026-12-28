@@ -54,7 +54,7 @@ Avoid sensationalism, speculation presented as fact and unnecessarily accusatory
 - Prefer straightforward, idiomatic and readable implementations.
 - Follow established repository conventions.
 - Apply the principles of separation of concerns and single responsibility where appropriate.
-- Avoid premature optimisation and overengineering.
+- Avoid premature optimisation and over-engineering.
 - Handle errors explicitly and provide meaningful diagnostic information.
 - Avoid introducing unnecessary external dependencies.
 - Keep documentation consistent with implementation changes.
