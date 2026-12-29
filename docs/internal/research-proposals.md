@@ -4,6 +4,8 @@
 
 This internal document serves as a living research backlog for the MH370 Evidence Dependency Analysis (MEDA) project.
 
+The inclusion of a research proposal does not imply endorsement of a hypothesis, validation of its supporting evidence or a commitment to conduct the proposed investigation.
+
 Its purpose is to capture potential research questions, hypotheses, methodological considerations and simply areas of interest that may warrant further investigation.
 
 Research proposals may be added, revised, assigned different priorities or closed as the project progresses and new information becomes available.
@@ -54,7 +56,7 @@ Closed proposals may be reopened when new evidence or relevant information becom
 #### Research Question
 
 To what extent is the proposed Java site supported by the available
-scientific evidences?
+scientific evidence?
 
 #### Motivation
 
