@@ -51,6 +51,41 @@ Closed proposals may be reopened when new evidence or relevant information becom
 | RP-261228-1 | Anderson Java site hypothesis | P5 | PROPOSED |
 | RP-261229-1 | Southwestern search corridor — Route ensemble and search coverage | P2 | DISCUSSING |
 
+### RP-261228-1: Anderson Java site hypothesis
+
+#### Research Question
+
+To what extent is the proposed Java site supported by the available
+scientific evidence?
+
+#### Motivation
+
+Ed Anderson proposes an alternative hypothesis based partly on the
+interpretation of seismic observations.
+
+The hypothesis warrants exploratory investigation to better understand
+its supporting evidence, scientific assumptions, methodological
+dependencies and compatibility with other available evidence.
+
+#### Sources
+
+- E. Anderson, ["A Consistent MH370 Waypoint Path to a Specific 7th Arc Location"](https://370location.org/2019/02/a-consistent-mh370-waypoint-path-to-a-specific-7th-arc-location/), 370Location.org, 23 February 2019.
+- ["What Happened to MH370? The Last Night, the Evidence, the Theories"](https://mh370map.com/what-happened-to-mh370), MH370 Map, accessed 28 December 2026.
+
+#### Dependencies
+
+- Understanding of Inmarsat BTO and BFO measurements.
+- Understanding of seismic and underwater acoustic evidence.
+- Access to relevant source data and publications.
+
+#### Findings
+
+MEDA has not independently established findings for this proposal.
+
+#### Resolution
+
+Pending investigation.
+
 ### RP-261229-1: Southwestern search corridor — Route ensemble and search coverage
 
 #### Research Question
@@ -74,6 +109,10 @@ In particular:
 Five candidate endpoints selected from the MH370 Map route ensemble
 appear to form a cluster southwest of the principal historical
 underwater search areas.
+
+The following coordinates were manually transcribed from the
+interactive MH370 Map route ensemble on 29 December 2026 and
+remain subject to verification against the underlying model output.
 
 | Route ID | Latitude | Longitude |
 | -------- | -------- | --------- |
@@ -126,41 +165,6 @@ historical search coverage remain subject to independent verification.
 MH370 Map's flight-path article gives an approximate fitted endpoint
 range of 32.1°S to 40.1°S; the listed endpoints at 40.13°S and 40.31°S
 are slightly south of that approximate limit and require checking.
-
-#### Resolution
-
-Pending investigation.
-
-### RP-261228-1: Anderson Java site hypothesis
-
-#### Research Question
-
-To what extent is the proposed Java site supported by the available
-scientific evidence?
-
-#### Motivation
-
-Ed Anderson proposes an alternative hypothesis based partly on the
-interpretation of seismic observations.
-
-The hypothesis warrants exploratory investigation to better understand
-its supporting evidence, scientific assumptions, methodological
-dependencies and compatibility with other available evidence.
-
-#### Sources
-
-- E. Anderson, ["A Consistent MH370 Waypoint Path to a Specific 7th Arc Location"](https://370location.org/2019/02/a-consistent-mh370-waypoint-path-to-a-specific-7th-arc-location/), 370Location.org, 23 February 2019.
-- ["What Happened to MH370? The Last Night, the Evidence, the Theories"](https://mh370map.com/what-happened-to-mh370), MH370 Map, accessed 28 December 2026.
-
-#### Dependencies
-
-- Understanding of Inmarsat BTO and BFO measurements.
-- Understanding of seismic and underwater acoustic evidence.
-- Access to relevant source data and publications.
-
-#### Findings
-
-MEDA has not independently established findings for this proposal.
 
 #### Resolution
 
