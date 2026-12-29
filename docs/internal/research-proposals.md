@@ -6,7 +6,7 @@ This internal document serves as a living research backlog for the MH370 Evidenc
 
 The inclusion of a research proposal does not imply endorsement of a hypothesis, validation of its supporting evidence or a commitment to conduct the proposed investigation.
 
-Its purpose is to capture potential research questions, hypotheses, methodological considerations and simply areas of interest that may warrant further investigation.
+Its purpose is to capture potential research questions, hypotheses, methodological considerations and areas of interest that may warrant further investigation.
 
 Research proposals may be added, revised, assigned different priorities or closed as the project progresses and new information becomes available.
 
@@ -49,7 +49,87 @@ Closed proposals may be reopened when new evidence or relevant information becom
 | ID | Title | Priority | Status |
 | -- | ----- | -------- | ------ |
 | RP-261228-1 | Anderson Java site hypothesis | P5 | PROPOSED |
+| RP-261229-1 | Southwestern search corridor — Route ensemble and search coverage | P2 | DISCUSSING |
 
+### RP-261229-1: Southwestern search corridor — Route ensemble and search coverage
+
+#### Research Question
+
+To what extent does the available scientific evidence support the
+southwestern region of the seventh arc as a potential search area
+for MH370?
+
+In particular:
+
+- What scientific and operational considerations account for the
+  historical selection or exclusion of this region?
+- How does the scientific support for this region compare with
+  other proposed search areas?
+- What underlying assumptions, evidence dependencies and
+  uncertainties influence the candidate endpoint distribution?
+- What evidence challenges this candidate area, and what operational obstacles might affect a search there?
+
+#### Motivation
+
+Five candidate endpoints selected from the MH370 Map route ensemble
+appear to form a cluster southwest of the principal historical
+underwater search areas.
+
+| Route ID | Latitude | Longitude |
+| -------- | -------- | --------- |
+| 10       | 39.59°S  | 85.38°E   |
+| 16       | 39.81°S  | 85.07°E   |
+| 6        | 39.92°S  | 84.62°E   |
+| 20       | 40.13°S  | 84.57°E   |
+| 14       | 40.31°S  | 84.03°E   |
+
+Whether this apparent cluster is scientifically meaningful, compatible
+with the available evidence or outside historical search coverage
+remains to be established.
+
+The route rankings and candidate endpoints must be independently
+assessed. Agreement between models does not necessarily constitute
+independent scientific corroboration.
+
+#### Research Objectives
+
+- Record the route IDs, ranking metric, tool settings and endpoint coordinates from a dated export or reproducible configuration.
+- Determine how route scores are defined and whether they indicate relative fit or can be interpreted probabilistically.
+- Independently reproduce the endpoint cluster and test its sensitivity to route-model assumptions and shared inputs.
+- Compare the candidate corridor with historical underwater search coverage, including coverage confidence and gaps.
+- Evaluate evidence that challenges the candidate area and identify operational obstacles to searching it.
+
+#### Sources
+
+- [MH370 Map flight-path article](https://mh370map.com/mh370-flight-path),
+  including its description of the route ensemble, accessed 29 December 2026.
+- [MH370 Map research page](https://mh370map.com/research), historical
+  search coverage and endpoint comparison, accessed 29 December 2026.
+
+#### Dependencies
+
+- Understanding of Inmarsat BTO and BFO measurements.
+- Understanding of aircraft performance and fuel constraints.
+- Understanding of debris drift modelling.
+- Understanding of end-of-flight scenarios and their implications
+  for search width.
+- Access to the route ensemble methodology and underlying data.
+- Access to historical underwater search coverage data.
+- Understanding of statistical inference and evidence dependencies.
+
+#### Findings
+
+MEDA has not independently established findings for this proposal.
+
+The candidate endpoints, route rankings and apparent absence of
+historical search coverage remain subject to independent verification.
+MH370 Map's flight-path article gives an approximate fitted endpoint
+range of 32.1°S to 40.1°S; the listed endpoints at 40.13°S and 40.31°S
+are slightly south of that approximate limit and require checking.
+
+#### Resolution
+
+Pending investigation.
 
 ### RP-261228-1: Anderson Java site hypothesis
 
