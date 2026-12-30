@@ -108,10 +108,6 @@ The project aims to examine several interconnected research domains, including:
 
 MEDA does not begin with a predetermined flight path, crash location or explanation for MH370's disappearance. Instead, it asks what the available evidence supports, what it contradicts and what remains uncertain.
 
-MEDA does not claim to have located MH370 or established its final
-location. The examination of a hypothesis, flight path or candidate
-search area does not imply endorsement or confirmation.
-
 MEDA distinguishes observations—the measurements and records—from interpretations—the explanations drawn from them. It will identify derived values, model outputs and hypotheses, and document the dependencies that connect them to conclusions.
 
 Transparency, reproducibility, evidence provenance and explicit documentation of scientific assumptions are central to this work.
