@@ -50,6 +50,7 @@ Closed proposals may be reopened when new evidence or relevant information becom
 | -- | ----- | -------- | ------ |
 | RP-261228-1 | Anderson Java site hypothesis | P5 | PROPOSED |
 | RP-261229-1 | Southwestern search corridor — Route ensemble and search coverage | P2 | DISCUSSING |
+| RP-261230-1 | Historical underwater search coverage and detection confidence | P2 | DISCUSSING |
 
 ### RP-261228-1: Anderson Java site hypothesis
 
@@ -165,6 +166,82 @@ historical search coverage remain subject to independent verification.
 MH370 Map's flight-path article gives an approximate fitted endpoint
 range of 32.1°S to 40.1°S; the listed endpoints at 40.13°S and 40.31°S
 are slightly south of that approximate limit and require checking.
+
+#### Resolution
+
+Pending investigation.
+
+### RP-261230-1: Historical underwater search coverage and detection confidence
+
+#### Research Question
+
+How should unsuccessful underwater searches update the probability
+that MH370 wreckage lies within previously surveyed areas?
+
+In particular, how do mapped coverage, seabed terrain, survey geometry,
+sensor performance, target characteristics, data quality and shared
+limitations between surveys affect the probability that wreckage would
+have been detected?
+
+#### Motivation
+
+Historical underwater searches constitute an important source of
+evidence when evaluating proposed MH370 wreckage locations.
+
+However, mapped or nominal survey coverage does not by itself establish
+the probability that a wreckage target would have been detected
+throughout an area.
+
+Detection may vary with seabed terrain, sonar shadows, survey geometry,
+sensor performance, target properties and data quality. The effect of
+an unsuccessful search therefore depends on the evidence available about
+those conditions and the area actually observed.
+
+Repeated surveys may share methods, data or environmental blind spots.
+Their non-detections should not automatically be treated as independent
+evidence that a target is absent.
+
+Understanding these considerations is important when comparing
+previously surveyed areas with alternative candidate search areas.
+
+#### Research Objectives
+
+- Establish the provenance, resolution and limitations of available
+  historical survey footprints and coverage data.
+- Distinguish geometric coverage from the conditional probability of
+  detecting a wreckage target within each surveyed area.
+- Identify how terrain, survey geometry, sensor performance, target
+  properties and data quality inform detection assumptions.
+- Assess whether repeated surveys share inputs or limitations, and how
+  those dependencies affect the combined evidential weight of
+  non-detections.
+- Test how plausible detection assumptions change comparisons between
+  previously surveyed areas and alternative candidate search areas.
+
+#### Sources
+
+- Australian Transport Safety Bureau, [*The Operational Search for
+  MH370*](https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf),
+  final report, 3 October 2017.
+- Australian Transport Safety Bureau, [*MH370 – First Principles
+  Review*](https://www.atsb.gov.au/sites/default/files/media/5772107/ae2014054_final-first-principles-report.pdf),
+  20 December 2016.
+- [MH370 Map research page](https://mh370map.com/research), including
+  its searched-area layers and model assumptions; accessed
+  30 December 2026. Treat this as a secondary, model-based resource
+  whose inputs and assumptions require independent assessment.
+
+#### Dependencies
+
+- Access to historical underwater search coverage data.
+- Understanding of sonar technology and survey methodology.
+- Understanding of seabed terrain and target detection limitations.
+- Understanding of aircraft wreckage characteristics.
+- Understanding of Bayesian inference and evidence dependencies.
+
+#### Findings
+
+MEDA has not independently established findings for this proposal.
 
 #### Resolution
 
