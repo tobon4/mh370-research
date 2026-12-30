@@ -7,6 +7,8 @@ on:
       - reopened
       - edited
       - synchronize
+    paths:
+      - '.github/workflows/**'
 
 permissions: {}
 
