@@ -8,4 +8,11 @@ exclude = [
     # ATSB requests fail from GitHub Actions runners.
     # References require manual verification.
     '^https://www\.atsb\.gov\.au/',
+
+    # Release Please compare links may reference a tag that does not exist yet.
+    '^https://github\.com/tobon4/mh370-research/compare/',
+
+    # This report URL returns 404 during automated link checks.
+    # Verify the reference manually.
+    '^https://www\.mot\.gov\.my/en/MH370%20Investigation%20Report/01-Report/MH370SafetyInvestigationReport\.pdf$',
 ]
