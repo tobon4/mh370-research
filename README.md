@@ -6,25 +6,46 @@ The project aims to make evidence provenance, dependencies and assumptions visib
 
 Above all, the disappearance of MH370 is a human tragedy involving 239 passengers and crew. MEDA recognises the profound loss experienced by their families and the importance of treating the subject with respect and sensitivity [\[1\]](#ref-malaysia-report).
 
+The ultimate motivation behind MEDA is to contribute, however modestly,
+to the scientific efforts aimed at locating MH370, in the hope that
+its discovery may help answer some of the questions that remain for
+the families and others affected by its disappearance.
+
 The project's scope will develop as research progresses and contributions grow.
 
 ## Motivation
 
-Over the years, researchers from many disciplines have worked to locate the aircraft. Improvements in data access, technology and AI may help researchers revisit earlier analyses and explore new approaches.
+Over the years, researchers from many disciplines have worked to
+locate the aircraft. Improvements in data access, analytical methods
+and technology may provide opportunities to revisit earlier analyses
+and explore new approaches.
 
 The project is motivated by:
 
-- An unresolved mystery more than a decade after MH370 disappeared.
-- A dedicated research community that continues to revisit data and develop new ideas.
-- An opportunity to help families and the public understand the evidence and the remaining uncertainties.
+- The importance of addressing the questions that remain unresolved
+  following the disappearance of MH370.
+- A dedicated research community that continues to examine evidence,
+  revisit earlier analyses and develop new approaches.
+- An opportunity to make evidence, its provenance and the remaining
+  uncertainties more accessible and transparent.
 
-### Elements of the Mystery
+### Unresolved Questions
 
 The questions around MH370 include both what happened to the aircraft and where it is. These questions are related, but answering one does not automatically answer the other.
 
 #### Possible causes
 
-The cause of MH370's loss remains undetermined [\[1\]](#ref-malaysia-report). Some analyses interpret flight-path evidence as indicating deliberate manoeuvres, but this is an interpretation to assess alongside other possibilities. Which observations support each explanation, and what assumptions and uncertainties accompany them?
+The cause of MH370's loss remains undetermined [\[1\]](#ref-malaysia-report).
+
+Some analyses interpret flight-path evidence as indicating deliberate
+manoeuvres. Such interpretations must be distinguished from the
+underlying observations and do not, on their own, establish the
+circumstances, intent or responsibility associated with the
+aircraft's disappearance.
+
+MEDA seeks to examine the evidence supporting different
+interpretations, the assumptions on which they depend and the
+uncertainties that remain.
 
 #### Locating the aircraft
 
@@ -78,7 +99,8 @@ The project aims to examine several interconnected research domains, including:
 - Radar observations and aircraft tracking data.
 - Aircraft performance and flight-path modelling.
 - Debris identification and oceanographic drift analysis.
-- Historical and ongoing underwater search operations.
+- Underwater search operations, including historical search coverage
+  and proposed search areas.
 - Published scientific research and independent analytical contributions.
 - Additional observations and hypotheses that warrant scientific investigation.
 
@@ -95,19 +117,24 @@ Findings should remain open to scrutiny, independent verification, revision or r
 ## About the Author
 
 I hold an MSc in Software Engineering (2004) and work as a DevOps engineer.
-I am drawn to the "known unknowns": mysteries such as:
+My professional and personal interests include data analysis,
+reproducibility, scientific reasoning and the investigation of
+complex problems where significant uncertainties remain.
 
-- The universe and quantum mechanics
-- The Dyatlov Pass incident
-- MH370
-
-The disappearance of MH370 is particularly fascinating to me because of its complexity, the diversity of available evidence and the uncertainty that remains despite extensive international search efforts.
-
-I am not an aviation accident investigator, nor do I claim specialist expertise in all the scientific disciplines involved. _This project is an independent research initiative driven by curiosity, critical thinking and a willingness to learn_.
+I am not an aviation accident investigator, nor do I claim
+specialist expertise in all the scientific disciplines involved.
+MEDA is an independent research initiative founded on critical
+thinking, transparency, scientific integrity and a willingness
+to learn.
 
 ### Contact
+
+Scientific feedback, constructive criticism and suggestions for
+collaboration are welcome.
+
 - Email: <tobias.bondesson@gmail.com>
 - LinkedIn: <https://www.linkedin.com/in/tobias-bondesson-09bb6862/>
+- GitHub: [Issues](https://github.com/tobon4/mh370-research/issues)
 
 ## Contribute
 
