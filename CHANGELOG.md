@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.1](https://github.com/tobon4/mh370-research/compare/v1.0.0...v1.0.1) (2026-12-31)
+
+
+### Documentation and Research
+
+* clarify README purpose and tone ([#8](https://github.com/tobon4/mh370-research/issues/8)) ([e1ec527](https://github.com/tobon4/mh370-research/commit/e1ec527492b1c1f2366adf140316e0652aea6ede))
+* **research:** add initial research objectives ([#11](https://github.com/tobon4/mh370-research/issues/11)) ([8953f77](https://github.com/tobon4/mh370-research/commit/8953f770b1bf44c772cc152fd5204ae125a804ca))
+* **research:** establish research proposal register ([#6](https://github.com/tobon4/mh370-research/issues/6)) ([4033767](https://github.com/tobon4/mh370-research/commit/403376728780fb572a6b24078934917370adc432))
+
 ## 1.0.0 (2026-12-28)
 
 
