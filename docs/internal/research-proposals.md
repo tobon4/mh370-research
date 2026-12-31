@@ -350,7 +350,7 @@ geographical uncertainty in later location estimates.
 
 - RP-261231-1 — Inmarsat evidence foundations.
 - RP-261231-10 — Radar evidence provenance and reconstruction
-  uncertainty.
+  uncertainty (investigate first despite its P3 priority).
 
 #### Findings
 
@@ -648,7 +648,7 @@ resolution, classification methods and drift modelling.
 #### Research Objectives
 
 - Catalogue relevant imagery observations, including the Pléiades
-  objects, and assess image resolution, classification and
+  object PHR3-7, and assess image resolution, classification and
   identification uncertainty.
 - Investigate alternative sources and any later identification or
   exclusion of observed objects.
