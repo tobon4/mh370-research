@@ -18,7 +18,8 @@ Research proposals are assigned unique identifiers using the format `RP-YYMMDD-N
 - `YYMMDD` represents the date of introduction.
 - `N` is a sequential number for that date, starting at 1.
 
-Each proposal should have a matching register row.
+Each proposal should have a matching register row, which is the
+authoritative source for its priority, effort and status.
 
 ### Priority
 
@@ -31,6 +32,21 @@ Each proposal should have a matching register row.
 | P5       | Exploratory    |
 
 Priorities reflect the anticipated relevance and value of an investigation to MEDA. They do not represent scientific credibility, confidence in a hypothesis or the probability of a proposed aircraft location.
+
+### Effort
+
+The effort classification represents the intended depth of an
+investigation rather than its technical complexity or estimated duration.
+
+| Effort | Description |
+| ------ | ----------- |
+| LOW    | Preliminary literature review, evidence identification and feasibility assessment. |
+| MEDIUM | Structured methodological assessment, comparative analysis and selected independent calculations. |
+| HIGH   | Extensive investigation, original data analysis, reproducible implementation and sensitivity analysis where feasible. |
+
+Effort classifications may be revised as research progresses. Neither
+priority nor effort constitutes a commitment to undertake or complete
+an investigation.
 
 ### Status
 
@@ -46,11 +62,22 @@ Closed proposals may be reopened when new evidence or relevant information becom
 
 ## Research Proposal Register
 
-| ID | Title | Priority | Status |
-| -- | ----- | -------- | ------ |
-| RP-261228-1 | Anderson Java site hypothesis | P5 | PROPOSED |
-| RP-261229-1 | Southwestern search corridor — Route ensemble and search coverage | P2 | DISCUSSING |
-| RP-261230-1 | Historical underwater search coverage and detection confidence | P2 | DISCUSSING |
+| ID | Research area | Priority | Effort | Status |
+| -- | ------------- | -------- | ------ | ------ |
+| RP-261228-1 | Anderson Java site hypothesis | P5 | LOW | PROPOSED |
+| RP-261229-1 | Southwestern search corridor — Route ensemble and search coverage | P2 | HIGH | DISCUSSING |
+| RP-261230-1 | Historical underwater search coverage and detection confidence | P2 | HIGH | DISCUSSING |
+| RP-261231-1 | Inmarsat evidence foundations | P1 | HIGH | PROPOSED |
+| RP-261231-2 | Northern flight-path reconstruction uncertainty | P2 | HIGH | PROPOSED |
+| RP-261231-3 | Satellite optical observation — Candidate Suomi Light | P3 | MEDIUM | PROPOSED |
+| RP-261231-4 | WSPR methodology and flight-path validation | P3 | LOW | PROPOSED |
+| RP-261231-5 | Debris drift and satellite evidence integration | P1 | HIGH | PROPOSED |
+| RP-261231-6 | Northern extent of the seventh arc | P2 | HIGH | PROPOSED |
+| RP-261231-7 | Comparative flight-path analysis | P2 | MEDIUM | PROPOSED |
+| RP-261231-8 | End-of-flight dynamics and search-width uncertainty | P2 | HIGH | PROPOSED |
+| RP-261231-9 | Satellite-detected floating objects | P3 | MEDIUM | PROPOSED |
+| RP-261231-10 | Radar evidence provenance and reconstruction uncertainty | P3 | MEDIUM | PROPOSED |
+| RP-270101-1 | Flight simulator data — Forensic provenance and evidential relevance | P3 | MEDIUM | PROPOSED |
 
 ### RP-261228-1: Anderson Java site hypothesis
 
@@ -238,6 +265,509 @@ previously surveyed areas with alternative candidate search areas.
 - Understanding of seabed terrain and target detection limitations.
 - Understanding of aircraft wreckage characteristics.
 - Understanding of Bayesian inference and evidence dependencies.
+
+#### Findings
+
+MEDA has not independently established findings for this proposal.
+
+#### Resolution
+
+Pending investigation.
+### RP-261231-1: Inmarsat evidence foundations
+
+#### Research Question
+
+What constraints on aircraft position and motion can be established
+from publicly available Inmarsat satellite communications measurements,
+independently of subsequent flight-path modelling assumptions?
+
+#### Motivation
+
+Satellite communications data underpin much published research
+concerning MH370. Understanding the measurements and their
+interpretation is necessary to assess subsequent analyses.
+
+#### Research Objectives
+
+- Catalogue publicly available BTO and BFO measurements and document
+  their provenance.
+- Explain the physical basis of the timing and frequency measurements,
+  distinguishing observations from calibration parameters, derived
+  values and model estimates.
+- Assess measurement uncertainties and modelling assumptions.
+- Reproduce selected foundational calculations where sufficient data
+  are available.
+- Identify which constraints follow from the measurements and which
+  depend on additional assumptions.
+
+#### Preliminary Sources
+
+- Ashton et al., *The Search for MH370*.
+- DST Group, *Bayesian Methods in the Search for MH370*.
+- Malaysian Safety Investigation Report, 2018.
+
+#### Dependencies
+
+Foundational investigation. No dependency on a preferred flight-path
+or search-area hypothesis.
+
+#### Findings
+
+MEDA has not independently established findings for this proposal.
+
+#### Resolution
+
+Pending investigation.
+
+### RP-261231-2: Northern flight-path reconstruction uncertainty
+
+#### Research Question
+
+How strongly do available observations constrain published
+reconstructions of MH370's northern flight path, and how does
+uncertainty in those reconstructions affect subsequent location
+estimates?
+
+#### Motivation
+
+Published reconstructions differ in their treatment of the southward
+turn and navigation assumptions. These differences may contribute to
+geographical uncertainty in later location estimates.
+
+#### Research Objectives
+
+- Examine the provenance and assumptions of published reconstructions,
+  including relevant historical navigation data and aircraft
+  performance constraints.
+- Assess their compatibility with available radar and satellite
+  communications evidence.
+- Test how reconstruction and modelling uncertainty affects
+  geographical conclusions.
+- Assess whether published route rankings support probabilistic
+  interpretations.
+
+#### Dependencies
+
+- RP-261231-1 — Inmarsat evidence foundations.
+- RP-261231-10 — Radar evidence provenance and reconstruction
+  uncertainty (investigate first despite its P3 priority).
+
+#### Findings
+
+MEDA has not independently established findings for this proposal.
+
+#### Resolution
+
+Pending investigation.
+
+### RP-261231-3: Satellite optical observation — Candidate Suomi Light
+
+#### Research Question
+
+What can be established from the Candidate Suomi Light observation,
+and to what extent could it provide independent geographical
+constraints concerning MH370?
+
+#### Motivation
+
+A point of light in Suomi NPP satellite imagery has been proposed as a
+possible observation of MH370. Its interpretation may depend on
+flight-path models and assumptions about the source of the light.
+
+#### Research Objectives
+
+- Examine the original imagery, sensor characteristics and published
+  detection and attribution methods.
+- Assess alternative sources of illumination and the statistical
+  significance of the observation.
+- Review assumptions about aircraft exterior lighting and reported
+  potential visual encounters.
+- Separate recorded observations from interpretations that depend on
+  existing flight-path models.
+- Assess any geographical constraints if attribution is justified.
+
+#### Preliminary Sources
+
+- Ulich and Bodin, *Technical Analysis of the Candidate Suomi Light*,
+  17 December 2026.
+- Relevant published analyses by Marchand and Blelly.
+
+#### Dependencies
+
+- RP-261231-1 — Inmarsat evidence foundations.
+- RP-261231-2 — Northern flight-path reconstruction uncertainty.
+
+#### Findings
+
+MEDA has not independently established findings for this proposal.
+
+#### Resolution
+
+Pending investigation.
+
+### RP-261231-4: WSPR methodology and flight-path validation
+
+#### Research Question
+
+To what extent can historical WSPR observations support independently
+validated aircraft tracking, and how compatible are published
+WSPR-based flight-path reconstructions with other available evidence?
+
+#### Motivation
+
+WSPR-based research has proposed flight-path reconstructions that
+differ from other published models. The methodology and resulting
+reconstructions warrant assessment.
+
+#### Research Objectives
+
+- Review the physical basis of WSPR-based aircraft detection and
+  published methods, validation experiments and technical criticisms.
+- Assess the feasibility of blinded validation against known
+  historical aircraft trajectories.
+- Examine uncertainty, false-positive rates and potential selection
+  effects.
+- Assess the complexity and physical consistency of published
+  reconstructions.
+- Identify dependencies on satellite data, performance models and
+  earlier research.
+
+#### Preliminary Sources
+
+- Godfrey, Coetzee and Maskell, *MH370 Flight Path Analysis*,
+  31 August 2023.
+- Subsequent methodological publications and technical responses
+  concerning WSPR-based aircraft tracking.
+
+#### Dependencies
+
+- RP-261231-1 — Inmarsat evidence foundations.
+- RP-261231-7 — Comparative flight-path analysis.
+
+#### Findings
+
+MEDA has not independently established findings for this proposal.
+
+#### Resolution
+
+A preliminary methodological and feasibility assessment will determine
+whether further investigation is warranted.
+
+### RP-261231-5: Debris drift and satellite evidence integration
+
+#### Research Question
+
+How can satellite communications and oceanographic debris drift
+evidence be evaluated and combined while accounting for uncertainty,
+assumptions and dependencies?
+
+#### Motivation
+
+Satellite communications analysis and debris drift modelling provide
+different geographical constraints on MH370's possible location.
+Published analyses may disagree, while apparent agreement may depend
+on shared assumptions or previously proposed search regions.
+
+#### Research Objectives
+
+- Examine the provenance and uncertainty of debris observations and
+  satellite communications measurements.
+- Review published drift studies, their validation methods and the
+  effects of debris properties, currents, waves, winds and discovery
+  processes on location estimates.
+- Compare geographical agreement and disagreement between drift and
+  satellite-based analyses.
+- Examine drift estimates published or reported by Professor Charitha
+  Pattiaratchi and the University of Western Australia as a case study.
+- Identify shared assumptions and evidence dependencies.
+- Assess methods for combining geographical constraints without
+  double-counting evidence.
+
+#### Preliminary Sources
+
+- CSIRO, *The Search for MH370 and Ocean Surface Drift*, Parts I–IV.
+- ATSB, *MH370 — First Principles Review*.
+- Relevant University of Western Australia drift research.
+- Published Inmarsat and DST Group analyses.
+
+#### Dependencies
+
+- RP-261231-1 — Inmarsat evidence foundations.
+- RP-261230-1 — Historical underwater search coverage and detection
+  confidence, where search non-detections are used.
+
+#### Findings
+
+MEDA has not independently established findings for this proposal.
+
+#### Resolution
+
+Pending investigation.
+
+### RP-261231-6: Northern extent of the seventh arc
+
+#### Research Question
+
+What evidence and modelling assumptions constrain the northern extent
+of plausible search locations along the seventh arc?
+
+#### Motivation
+
+Historical search-area definitions have changed as evidence and
+analyses have developed. Understanding why northern regions received
+lower priority may clarify geographical constraints and remaining
+uncertainty.
+
+#### Research Objectives
+
+- Review historical definitions of the seventh arc and associated
+  search regions, including the evidence and assumptions behind their
+  prioritisation or exclusion.
+- Assess published flight-path models, debris drift analyses and
+  historical surface-search evidence relevant to northern regions.
+- Test how geographical exclusions depend on underlying assumptions.
+- Distinguish regions that are physically incompatible, statistically
+  disfavoured or insufficiently investigated.
+
+#### Dependencies
+
+- RP-261231-1 — Inmarsat evidence foundations.
+- RP-261231-5 — Debris drift and satellite evidence integration.
+- RP-261230-1 — Historical underwater search coverage and detection
+  confidence.
+
+#### Findings
+
+MEDA has not independently established findings for this proposal.
+
+#### Resolution
+
+Pending investigation.
+
+### RP-261231-7: Comparative flight-path analysis
+
+#### Research Question
+
+What differences in evidence, modelling assumptions and statistical
+interpretation explain geographical discrepancies between published
+MH370 flight-path and location estimates?
+
+#### Motivation
+
+Published analyses propose substantially different geographical
+regions despite relying, in part, on the same satellite
+communications measurements. Explaining these differences is central
+to MEDA's research objectives.
+
+#### Research Objectives
+
+- Compare the DST Group Bayesian analysis with the 2020 Ulich,
+  Godfrey, Iannello and Banks analysis.
+- Examine selected candidate flight paths and research by Marchand
+  and Blelly.
+- Record the provenance and version of each model.
+- Distinguish best-fitting trajectories, probability distributions,
+  estimated airborne positions, predicted impact locations and
+  recommended search regions.
+- Compare assumptions, measurement residuals, uncertainty estimates
+  and validation methods, and identify shared data and dependencies.
+- Assess whether methodological differences explain the geographical
+  discrepancies.
+
+#### Dependencies
+
+- RP-261231-1 — Inmarsat evidence foundations.
+- RP-261231-2 — Northern flight-path reconstruction uncertainty.
+- RP-261231-5 — Debris drift and satellite evidence integration,
+  where applicable.
+
+#### Findings
+
+MEDA has not independently established findings for this proposal.
+
+#### Resolution
+
+Pending investigation.
+
+### RP-261231-8: End-of-flight dynamics and search-width uncertainty
+
+#### Research Question
+
+What evidence constrains MH370's possible end-of-flight dynamics and
+the distance between the seventh arc and the possible location of the
+main wreckage?
+
+#### Motivation
+
+End-of-flight models imply different widths and geographical
+distributions for potential underwater search areas. Uncertainty in
+these models may affect conclusions drawn from historical searches.
+
+#### Research Objectives
+
+- Review interpretations of the final satellite communications
+  observations and relevant aircraft performance and simulator
+  studies.
+- Assess recovered-debris evidence relevant to aircraft configuration
+  and impact conditions.
+- Compare published glide and high-energy descent models.
+- Distinguish inferred vertical motion, impact conditions and final
+  wreckage location.
+- Assess geographical implications of model uncertainty and its effect
+  on interpreting historical underwater search coverage.
+
+#### Dependencies
+
+- RP-261231-1 — Inmarsat evidence foundations.
+- RP-261230-1 — Historical underwater search coverage and detection
+  confidence.
+
+#### Findings
+
+MEDA has not independently established findings for this proposal.
+
+#### Resolution
+
+Pending investigation.
+
+### RP-261231-9: Satellite-detected floating objects
+
+#### Research Question
+
+What evidential significance can reasonably be attributed to floating
+objects detected in satellite imagery during or following the search
+for MH370?
+
+#### Motivation
+
+Satellite imagery acquired during the search contains objects
+classified as potentially or probably man-made. Their origin and
+relationship to MH370 remain uncertain and may depend on image
+resolution, classification methods and drift modelling.
+
+#### Research Objectives
+
+- Catalogue relevant imagery observations, including the Pléiades
+  object PHR3-7, and assess image resolution, classification and
+  identification uncertainty.
+- Investigate alternative sources and any later identification or
+  exclusion of observed objects.
+- Review associated drift estimates and possible explanations for
+  subsequent non-detection, including dispersion, degradation or
+  sinking.
+- Assess whether these observations provide meaningful independent
+  geographical constraints on MH370.
+
+#### Preliminary Sources
+
+- Geoscience Australia, satellite imagery analysis published by the
+  ATSB.
+- CSIRO, *The Search for MH370 and Ocean Surface Drift*, Part III.
+
+#### Dependencies
+
+- RP-261231-5 — Debris drift and satellite evidence integration.
+
+#### Findings
+
+MEDA has not independently established findings for this proposal.
+
+#### Resolution
+
+Pending investigation.
+
+### RP-261231-10: Radar evidence provenance and reconstruction uncertainty
+
+#### Research Question
+
+What constraints can reliably be established from publicly available
+radar observations concerning MH370, and how do processing and
+reconstruction uncertainties affect their interpretation?
+
+#### Motivation
+
+Radar observations inform published flight-path reconstructions.
+Presentations of radar evidence may include original measurements,
+digitised records, interpolations and derived estimates, which need to
+be distinguished.
+
+#### Research Objectives
+
+- Identify public radar datasets and document their provenance.
+- Distinguish original observations from processed, interpolated and
+  reconstructed data.
+- Examine available metadata on measurement accuracy, coverage and
+  uncertainty, and compare independently published representations.
+- Establish which reconstructed quantities the available data support
+  and assess the effects of radar uncertainty on geographical analyses.
+
+#### Preliminary Sources
+
+- Malaysian Safety Investigation Report, 2018.
+- Relevant ATSB and DST Group publications.
+- Public radar datasets, subject to provenance and licensing
+  verification.
+
+#### Dependencies
+
+No dependency on a preferred flight-path hypothesis.
+
+#### Findings
+
+MEDA has not independently established findings for this proposal.
+
+#### Resolution
+
+Pending investigation.
+
+### RP-270101-1: Flight simulator data — Forensic provenance and evidential relevance
+
+#### Research Question
+
+What can reliably be established from recovered home flight simulator
+data, and to what extent can these digital artefacts provide
+scientifically defensible information relevant to the investigation
+of MH370?
+
+#### Motivation
+
+Digital material recovered from the pilot-in-command's home flight
+simulator has been examined by official investigators and discussed
+by independent researchers. Published assessments differ in
+presentation and interpretation, so the material's provenance,
+completeness and limitations need to be established before assessing
+its evidential significance.
+
+#### Research Objectives
+
+- Catalogue public forensic reports, recovered datasets and relevant
+  publications, documenting the material's provenance and examination
+  history.
+- Investigate relevant simulator software, file formats and parameter
+  meanings.
+- Distinguish recovered artefacts from extracted simulator states,
+  derived values and reconstructed trajectories.
+- Examine uncertainty about the chronology and relationships between
+  recovered simulator states.
+- Compare the Malaysian authorities' and ATSB's findings and
+  investigative objectives.
+- Assess whether published interpretations can be reproduced and what
+  evidential relevance the data have alongside independently
+  established evidence concerning MH370.
+
+#### Preliminary Sources
+
+- Ministry of Transport Malaysia, *MH370 Safety Investigation Report*,
+  2018, Section 1.5, page 27.
+- Australian Transport Safety Bureau, *The Operational Search for
+  MH370*, 2017, page 98.
+- Relevant digital forensic reports and simulator documentation,
+  subject to availability and provenance verification.
+
+#### Dependencies
+
+- RP-261231-1 — Inmarsat evidence foundations.
+- RP-261231-7 — Comparative flight-path analysis, where applicable.
 
 #### Findings
 
