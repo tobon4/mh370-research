@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/tobon4/mh370-research/compare/v1.0.1...v1.0.2) (2026-12-31)
+
+
+### Documentation and Research
+
+* **research:** structure Inmarsat evidence foundations ([#12](https://github.com/tobon4/mh370-research/issues/12)) ([bd86371](https://github.com/tobon4/mh370-research/commit/bd863710559d45462b98b390891b7ef6f1a368ee))
+
 ## [1.0.1](https://github.com/tobon4/mh370-research/compare/v1.0.0...v1.0.1) (2026-12-31)
 
 
